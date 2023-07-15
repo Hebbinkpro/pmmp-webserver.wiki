@@ -1,4 +1,4 @@
-# WebClient
+
 The `WebClient` is a client that is connected to the server and it holds the address, port and socket from the client.
 
 ## Constructor
