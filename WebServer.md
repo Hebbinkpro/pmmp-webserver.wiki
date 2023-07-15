@@ -1,4 +1,4 @@
-# WebServer
+
 This is the main class of the virion. By creating a new instance of `WebServer` you can start the server, add routes and stop the server.<br>
 Before you start creating the web server you have to register your plugin.
 
